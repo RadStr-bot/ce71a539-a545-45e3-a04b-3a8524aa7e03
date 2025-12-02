@@ -1,2 +1,5 @@
-# ce71a539-a545-45e3-a04b-3a8524aa7e03
-Auto-generated repository to test Dataspecer connection
+# This repository is connected to [Dataspecer online tool](http://localhost:5174)
+
+Every commit to main generates documentation from the committed data specification. The documentation is generated in to the "publication-branch".
+
+Each commit the "publication-branch" is deployed using GitHub pages.
